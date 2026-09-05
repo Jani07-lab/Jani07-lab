@@ -55,13 +55,11 @@ Atualmente com foco em desenvolvimento web Full Stack, criando aplicações mode
 </p>
 
 ---
+## 🎯 Próximos Passos & Metas
 
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Jani07-lab&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br&cache_seconds=1800" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jani07-lab&theme=tokyonight&layout=compact&custom_title=Mais%20Usadas&langs_count=8&cache_seconds=1800" />
-</p>
+- [ ] Publicar um artigo sobre Dark Patterns
+- [ ] Desenvolver e publicar um projeto prático com MySql
+- [ ] Aprender a usar hashing com bcrypt para armazenar senhas de usuários de forma segura no banco de dados
 
 ---
 
