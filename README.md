@@ -2,7 +2,7 @@
 
 **`Desenvolvedora FullStack`**
 
-Me chamo Janielly Benicio e sou estudante de Ciência da Computação na UFC (Campus Quixadá).  
+Me chamo Janielly Benicio e sou graduanda do curso de Ciência da Computação na UFC (Campus Quixadá).  
 Atualmente com foco em desenvolvimento web Full Stack, criando aplicações modernas e escaláveis.
 
 - 🔭 Atualmente desenvolvendo: Plataforma GRADUS 
