@@ -57,7 +57,7 @@ Atualmente com foco em desenvolvimento web Full Stack, criando aplicações mode
 ---
 ## 🎯 Próximos Passos & Metas
 
-- [ ] Publicar um artigo sobre Dark Patterns
+- [x] Publicar um artigo sobre Dark Patterns
 - [ ] Desenvolver e publicar um projeto prático com MySql
 - [ ] Aprender a usar hashing com bcrypt para armazenar senhas de usuários de forma segura no banco de dados
 
