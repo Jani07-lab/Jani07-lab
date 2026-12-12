@@ -19,7 +19,7 @@ Atualmente com foco em desenvolvimento web Full Stack, criando aplicações mode
 ## 🚀 Projetos em Destaque
 
 <!-- Substitua pelos seus repositórios reais mais completos -->
-* **[Portifólio](https://Jani07-lab/Jani07-lab.github.io)**: Veja meu portifólio com um pouco do meu trabalho e habilidades.
+* **[Portifólio](https://Jani07-lab.github.io)**: Veja meu portifólio com um pouco do meu trabalho e habilidades.
 
 * **[Gradus-Studies](https://github.com/Jani07-lab/Gradus-Studies)**: Otimiza o tempo de estudo com gameficação, incentivando a permanência.  
   *Stack:* `Javascript` • `Bootstrap` • `CSS` • `HTML` • `Strapi`  
